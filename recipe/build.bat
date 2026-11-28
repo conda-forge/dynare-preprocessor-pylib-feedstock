@@ -9,7 +9,7 @@ meson setup ^
   --libdir="%LIBRARY_LIB%" ^
   --includedir="%LIBRARY_INC%" ^
   --buildtype=release build_preproc ^
-  -Dcpp_args="-I%LIBRARY_INC%" ^
+  -Dcpp_args="-I%LIBRARY_INC% -DBOOST_ALL_NO_LIB" ^
   -Dcpp_link_args="-L%LIBRARY_LIB%" ^
   -Dbuild_cli=disabled ^
   -Dbuild_library=enabled
